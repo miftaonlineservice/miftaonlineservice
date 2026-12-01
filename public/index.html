@@ -35,3 +35,4 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 (async()=>{const el=document.getElementById('packageCards');try{const r=await fetch('/api/packages');const j=await r.json();if(!r.ok)throw Error('Package API error');const ps=j.packages||[];el.innerHTML=ps.map(p=>`<article class="card pkg"><span class="tag">MONTHLY PACKAGE</span><div class="speed">${Number(p.speed_mbps)} Mbps</div><div>${esc(p.name)}</div><div class="price">৳${Number(p.price_bdt)} <small>/ মাস</small></div><a class="btn" href="/apply.html">এই প্যাকেজে আবেদন</a></article>`).join('')||'<div class="card">বর্তমানে কোনো প্যাকেজ নেই।</div>'}catch(error){el.innerHTML='<div class="card">প্যাকেজ লোড করা যায়নি। পরে আবার চেষ্টা করুন।</div>'}})();
 </script>
 </body></html>
+<!-- MIFTA Premium Design Update -->
