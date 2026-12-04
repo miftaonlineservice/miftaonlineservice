@@ -17,30 +17,16 @@
   --muted:#718096;
   --line:#e1eaf4;
 }
-
 *{box-sizing:border-box}
-
 body{
   margin:0;
   min-height:100vh;
-  background:radial-gradient(
-    circle at 85% 8%,
-    #d9f5ff 0,
-    #edf5ff 35%,
-    #f7f9fc 75%
-  );
+  background:radial-gradient(circle at 85% 8%,#d9f5ff 0,#edf5ff 35%,#f7f9fc 75%);
   font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;
   color:var(--ink);
 }
-
-.wrap{
-  max-width:780px;
-  margin:42px auto;
-  padding:0 16px;
-}
-
-.head,
-.panel{
+.wrap{max-width:780px;margin:42px auto;padding:0 16px}
+.head,.panel{
   background:#fff;
   border:1px solid var(--line);
   border-radius:23px;
@@ -48,20 +34,12 @@ body{
   margin-bottom:17px;
   box-shadow:0 14px 38px #102b4b10;
 }
-
-/* PORTAL HEADER */
 .head{
-  background:radial-gradient(
-    circle at 90% 10%,
-    #1267a8 0,
-    #0a3970 38%,
-    #06152d 82%
-  );
+  background:radial-gradient(circle at 90% 10%,#1267a8 0,#0a3970 38%,#06152d 82%);
   color:#fff;
   position:relative;
   overflow:hidden;
 }
-
 .head:after{
   content:"";
   position:absolute;
@@ -73,7 +51,6 @@ body{
   top:-105px;
   box-shadow:0 0 0 25px #ffffff09,0 0 0 52px #ffffff06;
 }
-
 .brandrow{
   display:flex;
   align-items:center;
@@ -81,13 +58,7 @@ body{
   position:relative;
   z-index:1;
 }
-
-.portalLogo{
-  display:block;
-  width:min(100%,300px);
-  height:auto;
-}
-
+.portalLogo{display:block;width:min(100%,300px);height:auto}
 .portalTag{
   display:inline-block;
   margin-top:18px;
@@ -101,27 +72,9 @@ body{
   position:relative;
   z-index:1;
 }
-
-/* LOGIN */
-h2{
-  margin:0 0 9px;
-  color:var(--navy);
-  font-size:23px;
-}
-
-.muted{
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.8;
-}
-
-label{
-  display:block;
-  font-weight:800;
-  margin:15px 0 7px;
-  font-size:14px;
-}
-
+h2{margin:0 0 9px;color:var(--navy);font-size:23px}
+.muted{color:var(--muted);font-size:13px;line-height:1.8}
+label{display:block;font-weight:800;margin:15px 0 7px;font-size:14px}
 input{
   width:100%;
   padding:14px 15px;
@@ -132,14 +85,11 @@ input{
   outline:none;
   transition:.2s;
 }
-
 input:focus{
   border-color:var(--blue);
   box-shadow:0 0 0 4px #0878e817;
   background:#fff;
 }
-
-/* BUTTON */
 .btn{
   margin-top:19px;
   width:100%;
@@ -153,26 +103,15 @@ input:focus{
   cursor:pointer;
   box-shadow:0 9px 22px #0878e82b;
 }
-
 .btn:hover{filter:brightness(1.04)}
-
 .hidden{display:none}
-
-.msg{
-  margin-top:13px;
-  color:#a12626;
-  font-size:13px;
-  min-height:18px;
-}
-
-/* DASHBOARD */
+.msg{margin-top:13px;color:#a12626;font-size:13px;min-height:18px}
 .info{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:13px;
   margin:20px 0;
 }
-
 .tile{
   background:linear-gradient(145deg,#f4f9ff,#edf6ff);
   border:1px solid #e4eff9;
@@ -180,27 +119,19 @@ input:focus{
   padding:16px;
   min-width:0;
 }
-
-.tile small{
-  display:block;
-  color:var(--muted);
-  font-size:12px;
-}
-
+.tile small{display:block;color:var(--muted);font-size:12px}
 .tile b{
   display:block;
   margin-top:7px;
   color:var(--navy);
   overflow-wrap:anywhere;
 }
-
 .toprow{
   display:flex;
   justify-content:space-between;
   align-items:center;
   gap:12px;
 }
-
 .out{
   background:#5a687b;
   color:#fff;
@@ -210,129 +141,75 @@ input:focus{
   font-weight:750;
   cursor:pointer;
 }
-
-.help{
-  border-top:1px solid var(--line);
-  padding-top:14px;
-  margin-top:17px;
-}
-
-/* MOBILE */
+.help{border-top:1px solid var(--line);padding-top:14px;margin-top:17px}
 @media(max-width:520px){
   .wrap{margin:20px auto}
-
-  .head,
-  .panel{
-    padding:20px;
-    border-radius:19px;
-  }
-
+  .head,.panel{padding:20px;border-radius:19px}
   .info{grid-template-columns:1fr}
-
   .toprow{align-items:flex-start}
-
-  .portalLogo{
-    width:min(100%,260px);
-  }
+  .portalLogo{width:min(100%,260px)}
 }
 </style>
 </head>
 
 <body>
-
 <div class="wrap">
 
-  <!-- BRAND HEADER -->
-  <header class="head">
+<header class="head">
+  <div class="brandrow">
+    <img class="portalLogo"
+         src="/mifta-logo-horizontal.svg"
+         alt="MIFTA ONLINE SERVICE">
+  </div>
+  <div class="portalTag">CUSTOMER PORTAL · গ্রাহক সেবা</div>
+</header>
 
-    <div class="brandrow">
-      <img
-        class="portalLogo"
-        src="/mifta-logo-horizontal(1).svg"
-        alt="MIFTA ONLINE SERVICE"
-      >
+<section class="panel" id="login">
+  <h2>গ্রাহক লগইন</h2>
+  <p class="muted">
+    আপনার Customer ID ও Password ব্যবহার করে নিরাপদে লগইন করুন।
+  </p>
+
+  <form id="form">
+    <label for="cid">Customer ID</label>
+    <input id="cid" autocomplete="username" required
+           maxlength="40" placeholder="আপনার Customer ID">
+
+    <label for="password">Password</label>
+    <input id="password" type="password"
+           autocomplete="current-password"
+           required maxlength="128"
+           placeholder="আপনার Password">
+
+    <button class="btn">লগইন করুন</button>
+  </form>
+
+  <div id="msg" class="msg" role="status"></div>
+
+  <p class="muted help">
+    লগইন তথ্য না পেলে MIFTA ONLINE SERVICE অফিসে যোগাযোগ করুন।
+  </p>
+</section>
+
+<section class="panel hidden" id="dashboard">
+  <div class="toprow">
+    <div>
+      <h2>আপনার অ্যাকাউন্ট</h2>
+      <p class="muted">আপনার সংযোগ ও বিলের তথ্য</p>
     </div>
+    <button class="out" id="logout">Logout</button>
+  </div>
 
-    <div class="portalTag">
-      CUSTOMER PORTAL · গ্রাহক সেবা
-    </div>
+  <div class="info" id="details"></div>
 
-  </header>
-
-  <!-- LOGIN FORM -->
-  <section class="panel" id="login">
-
-    <h2>গ্রাহক লগইন</h2>
-
-    <p class="muted">
-      আপনার Customer ID ও Password ব্যবহার করে নিরাপদে লগইন করুন।
-    </p>
-
-    <form id="form">
-
-      <label for="cid">Customer ID</label>
-
-      <input
-        id="cid"
-        autocomplete="username"
-        required
-        maxlength="40"
-        placeholder="আপনার Customer ID"
-      >
-
-      <label for="password">Password</label>
-
-      <input
-        id="password"
-        type="password"
-        autocomplete="current-password"
-        required
-        maxlength="128"
-        placeholder="আপনার Password"
-      >
-
-      <button class="btn">
-        লগইন করুন
-      </button>
-
-    </form>
-
-    <div id="msg" class="msg" role="status"></div>
-
-    <p class="muted help">
-      লগইন তথ্য না পেলে MIFTA ONLINE SERVICE অফিসে যোগাযোগ করুন।
-    </p>
-
-  </section>
-
-  <!-- CUSTOMER DASHBOARD -->
-  <section class="panel hidden" id="dashboard">
-
-    <div class="toprow">
-
-      <div>
-        <h2>আপনার অ্যাকাউন্ট</h2>
-        <p class="muted">আপনার সংযোগ ও বিলের তথ্য</p>
-      </div>
-
-      <button class="out" id="logout">
-        Logout
-      </button>
-
-    </div>
-
-    <div class="info" id="details"></div>
-
-    <p class="muted help">
-      বিল পরিশোধ বা অ্যাকাউন্টের তথ্য সংশোধনের জন্য অফিসে যোগাযোগ করুন।
-      এই পোর্টালে আপাতত অনলাইন পেমেন্ট চালু নেই।
-    </p>
-
-  </section>
+  <p class="muted help">
+    বিল পরিশোধ বা অ্যাকাউন্টের তথ্য সংশোধনের জন্য অফিসে যোগাযোগ করুন।
+    এই পোর্টালে আপাতত অনলাইন পেমেন্ট চালু নেই।
+  </p>
+</section>
 
 </div>
 
-<!-- CUSTOMER PORTAL SCRIPT -->
 <script>
 const $=id=>document.getElementById(id);
 
@@ -344,13 +221,8 @@ async function api(url,opt={}){
       ...(opt.headers||{})
     }
   });
-
   const j=await r.json().catch(()=>({}));
-
-  if(!r.ok){
-    throw Error(j.error||'অনুরোধ সম্পন্ন হয়নি');
-  }
-
+  if(!r.ok)throw Error(j.error||'অনুরোধ সম্পন্ন হয়নি');
   return j;
 }
 
@@ -390,10 +262,8 @@ function render(c){
   show(true);
 }
 
-/* LOGIN */
 $('form').onsubmit=async e=>{
   e.preventDefault();
-
   $('msg').textContent='লগইন হচ্ছে...';
 
   try{
@@ -407,25 +277,20 @@ $('form').onsubmit=async e=>{
 
     $('password').value='';
     $('msg').textContent='';
-
     render(j.customer);
-
   }catch(err){
     $('msg').textContent=err.message;
   }
 };
 
-/* LOGOUT */
 $('logout').onclick=async()=>{
   await api('/api/portal/logout',{
     method:'POST',
     body:'{}'
   }).catch(()=>{});
-
   show(false);
 };
 
-/* CHECK EXISTING SESSION */
 (async()=>{
   try{
     const j=await api('/api/portal/me');
