@@ -18,26 +18,16 @@
   --muted:#66758b;
   --line:#e3ebf4;
 }
-
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-
 body{
   margin:0;
   font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;
   color:var(--ink);
   background:#f7faff;
 }
-
 a{text-decoration:none;color:inherit}
-
-.wrap{
-  max-width:1120px;
-  margin:auto;
-  padding:0 20px;
-}
-
-/* HEADER */
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
 .nav{
   min-height:78px;
   display:flex;
@@ -45,14 +35,7 @@ a{text-decoration:none;color:inherit}
   justify-content:space-between;
   gap:18px;
 }
-
-.brand{
-  display:flex;
-  align-items:center;
-  font-weight:900;
-  color:var(--navy);
-}
-
+.brand{display:flex;align-items:center;font-weight:900;color:var(--navy)}
 .brandLogo{
   display:block;
   width:190px;
@@ -62,7 +45,6 @@ a{text-decoration:none;color:inherit}
   border-radius:12px;
   padding:5px 8px;
 }
-
 .links{
   display:flex;
   gap:22px;
@@ -70,10 +52,7 @@ a{text-decoration:none;color:inherit}
   font-size:14px;
   color:#42536b;
 }
-
 .links a:hover{color:var(--blue)}
-
-/* BUTTONS */
 .btn{
   display:inline-flex;
   align-items:center;
@@ -88,36 +67,20 @@ a{text-decoration:none;color:inherit}
   box-shadow:0 8px 20px #0878e82b;
   transition:.2s;
 }
-
-.btn:hover{
-  transform:translateY(-2px);
-  box-shadow:0 12px 25px #0878e83b;
-}
-
-.btn.green{
-  background:linear-gradient(100deg,#12a96b,var(--green));
-}
-
+.btn:hover{transform:translateY(-2px)}
+.btn.green{background:linear-gradient(100deg,#12a96b,var(--green))}
 .btn.secondary{
   background:#ffffff16;
   border:1px solid #ffffff55;
   box-shadow:none;
 }
-
-/* HERO */
 .hero{
-  background:radial-gradient(
-    circle at 82% 18%,
-    #1a7bc7 0,
-    #0c3767 31%,
-    #06152d 74%
-  );
+  background:radial-gradient(circle at 82% 18%,#1a7bc7 0,#0c3767 31%,#06152d 74%);
   color:white;
   padding:86px 0 92px;
   overflow:hidden;
   position:relative;
 }
-
 .hero:after{
   content:"";
   position:absolute;
@@ -129,7 +92,6 @@ a{text-decoration:none;color:inherit}
   bottom:-230px;
   box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff05;
 }
-
 .heroGrid{
   display:grid;
   grid-template-columns:1.15fr .85fr;
@@ -138,33 +100,28 @@ a{text-decoration:none;color:inherit}
   position:relative;
   z-index:1;
 }
-
 .eyebrow{
   color:#74dcf5;
   font-weight:900;
   letter-spacing:2px;
   font-size:12px;
 }
-
 .hero h1{
   font-size:clamp(34px,5vw,58px);
   line-height:1.13;
   margin:15px 0;
 }
-
 .hero p{
   color:#d1e3f5;
   line-height:1.9;
   max-width:590px;
 }
-
 .heroActions{
   display:flex;
   gap:12px;
   flex-wrap:wrap;
   margin-top:25px;
 }
-
 .signal{
   height:290px;
   border:1px solid #ffffff35;
@@ -176,9 +133,7 @@ a{text-decoration:none;color:inherit}
   box-shadow:0 25px 65px #0003;
   backdrop-filter:blur(8px);
 }
-
-.signal:before,
-.signal:after{
+.signal:before,.signal:after{
   content:"";
   position:absolute;
   border:1px solid #53d6f5;
@@ -187,51 +142,38 @@ a{text-decoration:none;color:inherit}
   height:185px;
   opacity:.35;
 }
-
-.signal:after{
-  width:235px;
-  height:235px;
-}
-
+.signal:after{width:235px;height:235px}
 .signalIcon{
   font-size:88px;
   color:#7de7ff;
   z-index:1;
   text-shadow:0 0 35px var(--cyan);
 }
-
-/* SECTIONS */
 .section{padding:72px 0}
 .center{text-align:center}
-
 .kicker{
   color:var(--blue);
   font-size:12px;
   font-weight:950;
   letter-spacing:2px;
 }
-
 .section h2{
   font-size:clamp(26px,3vw,38px);
   margin:9px 0 12px;
   color:var(--navy);
 }
-
 .lead{
   color:var(--muted);
   line-height:1.9;
   max-width:700px;
   margin:0 auto;
 }
-
-/* PACKAGE CARDS */
 .cards{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:18px;
   margin-top:34px;
 }
-
 .card{
   background:white;
   border:1px solid var(--line);
@@ -240,38 +182,14 @@ a{text-decoration:none;color:inherit}
   box-shadow:0 12px 35px #102b4b0b;
   transition:.2s;
 }
-
-.card:hover,
-.feature:hover{
+.card:hover,.feature:hover{
   transform:translateY(-4px);
   box-shadow:0 18px 38px #102b4b14;
 }
-
-.pkg{
-  display:flex;
-  flex-direction:column;
-  gap:10px;
-  text-align:left;
-}
-
-.speed{
-  font-size:34px;
-  font-weight:950;
-  color:var(--navy);
-}
-
-.price{
-  font-size:29px;
-  font-weight:950;
-  color:var(--blue);
-}
-
-.price small{
-  font-size:13px;
-  color:var(--muted);
-  font-weight:500;
-}
-
+.pkg{display:flex;flex-direction:column;gap:10px;text-align:left}
+.speed{font-size:34px;font-weight:950;color:var(--navy)}
+.price{font-size:29px;font-weight:950;color:var(--blue)}
+.price small{font-size:13px;color:var(--muted);font-weight:500}
 .tag{
   display:inline-block;
   background:#eaf6ff;
@@ -282,17 +200,13 @@ a{text-decoration:none;color:inherit}
   font-weight:900;
   width:max-content;
 }
-
 .pkg .btn{margin-top:8px}
-
-/* FEATURES */
 .features{
   display:grid;
   grid-template-columns:repeat(3,1fr);
   gap:18px;
   margin-top:34px;
 }
-
 .feature{
   background:white;
   border:1px solid var(--line);
@@ -300,22 +214,14 @@ a{text-decoration:none;color:inherit}
   padding:24px;
   transition:.2s;
 }
-
-.feature b{
-  display:block;
-  margin:11px 0 6px;
-}
-
+.feature b{display:block;margin:11px 0 6px}
 .feature p{
   margin:0;
   color:var(--muted);
   font-size:13px;
   line-height:1.8;
 }
-
 .icon{font-size:27px}
-
-/* CTA */
 .cta{
   background:linear-gradient(120deg,#071a35,#0b4c86);
   color:#fff;
@@ -327,21 +233,13 @@ a{text-decoration:none;color:inherit}
   gap:20px;
   box-shadow:0 18px 40px #071a3520;
 }
-
-.cta p{
-  color:#c7dced;
-  margin-bottom:0;
-  line-height:1.8;
-}
-
-/* CONTACT */
+.cta p{color:#c7dced;margin-bottom:0;line-height:1.8}
 .contactGrid{
   display:grid;
   grid-template-columns:1fr 1fr;
   gap:18px;
   margin-top:30px;
 }
-
 .contactItem{
   background:#fff;
   border:1px solid var(--line);
@@ -349,12 +247,9 @@ a{text-decoration:none;color:inherit}
   padding:23px;
   text-align:left;
 }
-
 .contactItem small{color:var(--muted)}
 .contactItem h3{margin:12px 0}
 .contactItem a:hover{color:var(--blue)}
-
-/* FOOTER */
 footer{
   background:#06152d;
   color:#c9d8e8;
@@ -362,53 +257,26 @@ footer{
   margin-top:65px;
   font-size:13px;
 }
-
 .footrow{
   display:flex;
   justify-content:space-between;
   gap:20px;
   flex-wrap:wrap;
 }
-
 .muted{color:#9cb0c7}
 footer a:hover{color:#74dcf5}
-
-/* MOBILE */
 @media(max-width:760px){
   .links{display:none}
-
   .hero{padding:58px 0}
-
   .heroGrid{grid-template-columns:1fr}
-
   .signal{height:195px}
-
-  .cards,
-  .features{
-    grid-template-columns:1fr;
-  }
-
+  .cards,.features{grid-template-columns:1fr}
   .contactGrid{grid-template-columns:1fr}
-
-  .cta{
-    display:block;
-    padding:28px;
-  }
-
+  .cta{display:block;padding:28px}
   .cta .btn{margin-top:18px}
-
   .nav{gap:8px}
-
-  .brandLogo{
-    width:145px;
-    max-width:45vw;
-  }
-
-  .nav>.btn{
-    padding:10px 12px;
-    font-size:12px;
-  }
-
+  .brandLogo{width:145px;max-width:45vw}
+  .nav>.btn{padding:10px 12px;font-size:12px}
   .section{padding:56px 0}
 }
 </style>
@@ -416,15 +284,11 @@ footer a:hover{color:#74dcf5}
 
 <body>
 
-<!-- HEADER -->
 <header class="wrap nav">
-
   <a class="brand" href="/" aria-label="MIFTA ONLINE SERVICE">
-    <img
-      class="brandLogo"
-      src="/mifta-logo-horizontal(1).svg"
-      alt="MIFTA ONLINE SERVICE"
-    >
+    <img class="brandLogo"
+         src="/mifta-logo-horizontal.svg"
+         alt="MIFTA ONLINE SERVICE">
   </a>
 
   <nav class="links">
@@ -435,55 +299,36 @@ footer a:hover{color:#74dcf5}
   </nav>
 
   <a class="btn" href="/portal.html">Customer Portal</a>
-
 </header>
 
 <main>
 
-<!-- HERO -->
 <section class="hero">
   <div class="wrap heroGrid">
-
     <div>
       <div class="eyebrow">YOUR CONNECTION, OUR COMMITMENT</div>
-
-      <h1>
-        দ্রুতগতির ইন্টারনেট,<br>
-        আপনার হাতের নাগালে।
-      </h1>
-
+      <h1>দ্রুতগতির ইন্টারনেট,<br>আপনার হাতের নাগালে।</h1>
       <p>
         MIFTA ONLINE SERVICE-এর সঙ্গে থাকুন সংযুক্ত।
         বাসা ও প্রতিষ্ঠানের জন্য নির্ভরযোগ্য ইন্টারনেট সেবা
         এবং সহজ অনলাইন সংযোগ আবেদন।
       </p>
-
       <div class="heroActions">
-        <a class="btn green" href="/apply.html">
-          নতুন সংযোগের আবেদন
-        </a>
-
-        <a class="btn secondary" href="#packages">
-          প্যাকেজ দেখুন
-        </a>
+        <a class="btn green" href="/apply.html">নতুন সংযোগের আবেদন</a>
+        <a class="btn secondary" href="#packages">প্যাকেজ দেখুন</a>
       </div>
     </div>
 
     <div class="signal">
       <div class="signalIcon">⌁</div>
     </div>
-
   </div>
 </section>
 
-<!-- ABOUT -->
 <section class="section" id="about">
   <div class="wrap center">
-
     <div class="kicker">ABOUT MIFTA</div>
-
     <h2>সংযোগের নির্ভরযোগ্য ঠিকানা</h2>
-
     <p class="lead">
       আমাদের লক্ষ্য হলো গ্রাহকদের কাছে দ্রুত, নির্ভরযোগ্য
       ও নিরবচ্ছিন্ন ইন্টারনেট সেবা পৌঁছে দেওয়া।
@@ -491,139 +336,93 @@ footer a:hover{color:#74dcf5}
     </p>
 
     <div class="features">
-
       <div class="feature">
         <div class="icon">⚡</div>
         <b>দ্রুতগতির সংযোগ</b>
         <p>আপনার প্রয়োজন অনুযায়ী একাধিক স্পিডের প্যাকেজ।</p>
       </div>
-
       <div class="feature">
         <div class="icon">🛠️</div>
         <b>সহায়তা ও সাপোর্ট</b>
         <p>সংযোগ সংক্রান্ত প্রয়োজনে আমাদের সঙ্গে যোগাযোগ করুন।</p>
       </div>
-
       <div class="feature">
         <div class="icon">🌐</div>
         <b>সহজ অনলাইন সেবা</b>
         <p>অনলাইনে নতুন সংযোগের আবেদন ও গ্রাহক পোর্টাল।</p>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- PACKAGES -->
 <section class="section" id="packages" style="background:#eef5fc">
   <div class="wrap center">
-
     <div class="kicker">INTERNET PACKAGES</div>
-
     <h2>আপনার প্রয়োজনের প্যাকেজ</h2>
-
     <p class="lead">
       মাসিক প্যাকেজের বিস্তারিত দেখে অনলাইনে সংযোগের আবেদন করুন।
     </p>
-
     <div class="cards" id="packageCards">
       <div class="card">প্যাকেজ লোড হচ্ছে...</div>
     </div>
-
   </div>
 </section>
 
-<!-- CTA -->
 <section class="section">
   <div class="wrap">
-
     <div class="cta">
-
       <div>
         <div class="eyebrow">GET CONNECTED</div>
-
-        <h2 style="color:white;margin:8px 0">
-          নতুন সংযোগ নিতে প্রস্তুত?
-        </h2>
-
-        <p>
-          অনলাইন ফর্ম পূরণ করুন, আমাদের টিম আপনার সঙ্গে যোগাযোগ করবে।
-        </p>
+        <h2 style="color:white;margin:8px 0">নতুন সংযোগ নিতে প্রস্তুত?</h2>
+        <p>অনলাইন ফর্ম পূরণ করুন, আমাদের টিম আপনার সঙ্গে যোগাযোগ করবে।</p>
       </div>
-
-      <a class="btn green" href="/apply.html">
-        আবেদন করুন
-      </a>
-
+      <a class="btn green" href="/apply.html">আবেদন করুন</a>
     </div>
-
   </div>
 </section>
 
-<!-- CONTACT -->
 <section class="section" id="contact">
   <div class="wrap center">
-
     <div class="kicker">CONTACT US</div>
-
     <h2>যোগাযোগ করুন</h2>
-
     <div class="contactGrid">
-
       <div class="contactItem">
         <small>অফিসের ঠিকানা</small>
         <h3>জামাল হাট</h3>
         <p>সুন্দরগঞ্জ, গাইবান্ধা</p>
         <p>অফিস : জামাল হাট, সুন্দরগঞ্জ, গাইবান্ধা</p>
       </div>
-
       <div class="contactItem">
         <small>ফোন নম্বর</small>
-
-        <h3>
-          <a href="tel:01796783283">01796783283</a>
-        </h3>
-
-        <h3>
-          <a href="tel:01728506015">01728506015</a>
-        </h3>
-
+        <h3><a href="tel:01796783283">01796783283</a></h3>
+        <h3><a href="tel:01728506015">01728506015</a></h3>
         <p>সংযোগ ও সেবা সংক্রান্ত তথ্যের জন্য যোগাযোগ করুন।</p>
       </div>
-
     </div>
   </div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
 <footer>
   <div class="wrap footrow">
-
     <div>
       <b>MIFTA ONLINE SERVICE</b>
-      <div class="muted">
-        দ্রুত, নির্ভরযোগ্য ও নিরবচ্ছিন্ন ইন্টারনেট সেবা।
-      </div>
+      <div class="muted">দ্রুত, নির্ভরযোগ্য ও নিরবচ্ছিন্ন ইন্টারনেট সেবা।</div>
     </div>
-
     <div>
       অফিস : জামাল হাট, সুন্দরগঞ্জ, গাইবান্ধা<br>
       যোগাযোগ:
       <a href="tel:01796783283">01796783283</a>,
       <a href="tel:01728506015">01728506015</a>
     </div>
-
     <div>
       <a href="/portal.html">Customer Portal</a> ·
       <a href="/apply.html">নতুন সংযোগ</a>
     </div>
-
   </div>
 </footer>
 
-<!-- PACKAGE API -->
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({
   '&':'&amp;',
@@ -635,36 +434,23 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({
 
 (async()=>{
   const el=document.getElementById('packageCards');
-
   try{
     const r=await fetch('/api/packages');
     const j=await r.json();
-
     if(!r.ok)throw Error('Package API error');
 
     const ps=j.packages||[];
-
     el.innerHTML=ps.map(p=>`
       <article class="card pkg">
         <span class="tag">MONTHLY PACKAGE</span>
-
-        <div class="speed">
-          ${Number(p.speed_mbps)} Mbps
-        </div>
-
+        <div class="speed">${Number(p.speed_mbps)} Mbps</div>
         <div>${esc(p.name)}</div>
-
         <div class="price">
-          ৳${Number(p.price_bdt)}
-          <small>/ মাস</small>
+          ৳${Number(p.price_bdt)} <small>/ মাস</small>
         </div>
-
-        <a class="btn" href="/apply.html">
-          এই প্যাকেজে আবেদন
-        </a>
+        <a class="btn" href="/apply.html">এই প্যাকেজে আবেদন</a>
       </article>
     `).join('')||'<div class="card">বর্তমানে কোনো প্যাকেজ নেই।</div>';
-
   }catch(error){
     el.innerHTML='<div class="card">প্যাকেজ লোড করা যায়নি। পরে আবার চেষ্টা করুন।</div>';
   }
